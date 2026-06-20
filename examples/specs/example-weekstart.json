@@ -1,0 +1,49 @@
+{
+  "kind": "weekstart",
+  "slug": "example-weekstart",
+  "palette": "weekstart",
+  "s1": {
+    "label": "DASHBOARD FORMAT",
+    "headline": ["Week 00.", "Hero number.", "*Navy* theme."],
+    "hero": "+12.345",
+    "hero_label": "Sample metric"
+  },
+  "s2": {
+    "label": "DATA TABLE",
+    "headline": ["Bars and values,", "auto-*aligned*."],
+    "sub": "Positive values render green, negative red.",
+    "rows": [
+      ["AAA", 30, "+78.5%"],
+      ["BBB", 25, "+29.3%"],
+      ["CCC", 18, "+23.4%"],
+      ["DDD", 9, "+209.1%"],
+      ["EEE", 7, "-2.7%"],
+      ["FFF", 6, "+5.1%"]
+    ]
+  },
+  "s3": {
+    "label": "TEXT SLIDE",
+    "headline": ["Headline plus", "*paragraphs*."],
+    "paras": [
+      "A generic text layout: label, headline with an italic accent, and wrapped body paragraphs.",
+      "Reused across multiple formats."
+    ]
+  },
+  "s4": {
+    "label": "ANOTHER ONE",
+    "headline": ["Same layout.", "*Different* data."],
+    "paras": [
+      "Green for winners, red for losers, the same calm treatment for both.",
+      "Illustrative numbers only."
+    ]
+  },
+  "s5": {
+    "label": "NEXT UP",
+    "hsize": 84,
+    "headline": ["The closer.", "*Inverted* palette."],
+    "paras": [
+      "Every format ends on a dark slide for a clean visual close."
+    ],
+    "disclaimer": "Sample render. Not advice."
+  }
+}

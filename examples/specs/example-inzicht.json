@@ -1,0 +1,26 @@
+{
+  "kind": "inzicht",
+  "slug": "example-inzicht",
+  "palette": "inzicht",
+  "s1": {
+    "label": "INSIGHT FORMAT",
+    "headline": ["Three slides.", "One *idea*.", "Gold accents."]
+  },
+  "s2": {
+    "label": "THE IDEA",
+    "headline": ["Italic words", "turn *gold*."],
+    "paras": [
+      "Wrap a word in asterisks in the spec, and the engine renders it in the format's accent colour and italic font.",
+      "Each format defines its own accent. This one uses gold on forest green."
+    ]
+  },
+  "s3": {
+    "label": "HOW IT WORKS",
+    "headline": ["Data in.", "*Brand* out."],
+    "paras": [
+      "Content lives in JSON. Styling lives in code. The two never mix.",
+      "Edit text without touching design. Change design without touching text."
+    ],
+    "disclaimer": "Sample render."
+  }
+}

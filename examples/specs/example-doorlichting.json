@@ -1,0 +1,62 @@
+{
+  "kind": "doorlichting",
+  "slug": "example-doorlichting",
+  "palette": "doorlichting",
+  "s1": {
+    "label": "COMPANY DEEP-DIVE",
+    "watermark": "HLG",
+    "headline": ["Helios Grid.", "Sample company.", "*Rendered* from data."],
+    "body": "Every slide in this carousel is generated from one JSON spec. No manual design. The data below is illustrative.",
+    "pills": [["NYSE · HLG", "SAMPLE DATA"], ["GENERATED · BY CODE"]]
+  },
+  "s2": {
+    "label": "THE BUSINESS",
+    "headline": ["What it does,", "in *one* slide."],
+    "paras": [
+      "Helios Grid builds the unglamorous hardware that powers data centers: cables, transformers, grid components.",
+      "A fictional company, used here only to demonstrate the engine and its layout system."
+    ],
+    "chart": {
+      "title": "ORDER BOOK · BOOK-TO-BILL",
+      "bars": [["Orders in", "1.3x", 1.0], ["Revenue out", "1.0x", 0.77]]
+    }
+  },
+  "s3": {
+    "label": "THE NUMBERS",
+    "headline": ["Three stats,", "auto-*laid out*."],
+    "paras": [
+      "The stat cards below are positioned and sized by the engine. Change a value in the spec and they re-render.",
+      "All figures here are illustrative."
+    ],
+    "cards": [["$6.1B", "REVENUE"], ["+8.3%", "GROWTH"], ["19%", "MARGIN"]]
+  },
+  "s4": {
+    "label": "THE BULL CASE",
+    "headline": ["Why it could", "*work*."],
+    "intro": "Bullet slides take a list of lead-in and body pairs, and wrap them automatically.",
+    "bullets": [
+      ["Structural demand.", "Data centers and grid upgrades need this hardware for years."],
+      ["Order backlog.", "More comes in than goes out, quarter after quarter."],
+      ["Pricing power.", "Certified components are not easily swapped for a cheaper option."]
+    ]
+  },
+  "s5": {
+    "label": "THE BEAR CASE",
+    "headline": ["What could", "go *wrong*."],
+    "intro": "Same layout, different content. One template, reused.",
+    "bullets": [
+      ["Valuation.", "Priced for perfection leaves no room for a miss."],
+      ["Cyclicality.", "Industrial demand moves in waves."],
+      ["Concentration.", "A few large customers drive the backlog."]
+    ]
+  },
+  "s6": {
+    "label": "CONCLUSION",
+    "headline": ["One engine.", "Every *format*."],
+    "paras": [
+      "This dark closing slide uses the same code path as the light slides, with an inverted palette.",
+      "Swap the palette name in the spec to retheme the whole carousel."
+    ],
+    "disclaimer": "Illustrative sample. Not investment advice."
+  }
+}
